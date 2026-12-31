@@ -18,7 +18,7 @@ Metadata:
       - logs
       - tco
     HomePageUrl: https://coralogix.com
-    SemanticVersion: 1.0.18
+    SemanticVersion: 1.0.19
     SourceCodeUrl: https://github.com/coralogix/coralogix-aws-serverless
   AWS::CloudFormation::Interface:
     ParameterGroups:
@@ -151,7 +151,7 @@ Resources:
     Properties:
       CodeUri: dynamic_tco_lambda_app/
       Handler: app.lambda_handler
-      Runtime: python3.9
+      Runtime: python3.13
       ReservedConcurrentExecutions: 1
       Architectures:
         - Ref: FunctionArchitecture
